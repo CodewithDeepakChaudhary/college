@@ -1,0 +1,10 @@
+Image Processing :-
+
+What is an Image ?
+- collection  of pixels
+pixels = smallest unit
+RGB = 3 Channels
+0 to 255
+
+Grayscale
+0 to 1
